@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merf</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="fade-in home">
+  <header>
+  <a href="index.html" class="logo">
+    <img src="batmanlogo1.png" alt="MERF Logo">
+  </a>
+  <div class="menu-toggle" id="menu-toggle">
+    <div class="bar"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+  </div>
+  <nav id="navbar">
+    <ul>
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="skills.html" class="nav-link">Skills</a></li>
+      <li><a href="projects.html" class="nav-link">Projects</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome!</h1> </br>
+      <p>I am vengeance. I am the night. I am Ace Jundam. </br>
+        Everything ya wanna know bout me is in this bih <br> <br>
+        Lets start!
+        <div class="buttons">
+        <a href="about.html" class="seeyuh-link">
+  <img src="riddle.png" alt="Seeyuh" class="seeyuh-img">
+</a>
+
+<style>
+.seeyuh-img {
+  width: 150px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.seeyuh-img:hover {
+  transform: scale(1.1);
+}
+html {
+  scroll-behavior: smooth;
+}
+</style>
+
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const navbar = document.getElementById('navbar').querySelector('ul');
+
+  menuToggle.addEventListener('click', () => {
+    navbar.classList.toggle('active');
+    menuToggle.classList.toggle('active');
+  });
+</script>
+
